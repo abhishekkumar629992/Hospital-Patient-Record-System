@@ -1,0 +1,12 @@
+{
+  "abhishek" : {
+    "username" : "abhishek",
+    "passwordHash" : "k4I/JE7rVWU4QHY59VcwTw==:4n835ND7MykG065V2aPYELt/fvIEHwmo68rCTtn/Er4=",
+    "role" : "STAFF"
+  },
+  "abhishekspj1211" : {
+    "username" : "abhishekspj1211",
+    "passwordHash" : "nH2/D368gwAx2Fe+zTJF6g==:WYvHF3ohh+tU/Q9YqRYx2Bmj5pxkhoA9EVPHX8cK8/k=",
+    "role" : "STAFF"
+  }
+}
